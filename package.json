@@ -1,0 +1,10 @@
+{
+  "name": "isror-ia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "knowledge:rebuild": "node scripts/knowledge/rebuild-index.js",
+    "knowledge:new": "node scripts/knowledge/new-entry.js"
+  }
+}
