@@ -1,59 +1,41 @@
-# ISROR Database Explorer Skill
+---
+name: isror-database-explorer
+description: Explore Silkroad or ISROR SQL Server databases, schema relationships, player data, economy tables, and anomalies. Use when the task requires inspecting tables, tracing dependencies, profiling data quality, investigating exploits, or building safe read-oriented SQL understanding before making changes.
+---
 
-**Name:** ISROR AI Database Explorer  
-**Description:** Explores SQL databases from ISRO-R game servers, analyzing table structures, relationships, and data patterns  
-**Domain:** Database Analysis & Exploration
+# ISROR Database Explorer
 
-## Overview
+Use this skill after `isror-command-center` has identified that the task is primarily database-driven.
 
-This skill enables AI agents to systematically explore and analyze game server databases, discovering schema relationships, data anomalies, and system architecture.
+## Workflow
 
-## Capabilities
+1. Start in read-oriented mode and confirm the target database or table set.
+2. Inspect schema, keys, naming patterns, and likely relationships.
+3. Trace the business meaning of the data against game systems.
+4. Check for anomalies, exploit signatures, or impossible states.
+5. Capture durable findings in `knowledge/database/` when they will help future work.
 
-- **Table Analysis**: Explore and document database schema
-- **Relationship Detection**: Identify foreign keys and data dependencies
-- **Player Data Inspection**: Analyze player profiles, statistics, and progress
-- **Economy Systems Analysis**: Investigate gold, items, market systems
-- **Data Quality Checks**: Detect anomalies and inconsistencies
+## What this skill is good at
 
-## When to Use
+- documenting table structure and column meaning
+- finding foreign-key-like relationships in legacy schemas
+- tracing player, guild, item, economy, and event data paths
+- surfacing duplicates, impossible values, or suspicious distributions
+- preparing safe SQL investigation before tooling or fixes are built
 
-Use this skill when you need to:
+## Rules
 
-- Understand the database structure of an ISRO-R server
-- Identify relationships between tables
-- Analyze player or item data
-- Investigate economy systems
-- Detect data inconsistencies or exploits
+- prefer read-only queries first
+- treat naming conventions as hints, not truth
+- validate findings against real row samples before concluding behavior
+- separate schema discovery from remediation plans
+- record stable table maps or query patterns back into knowledge
 
-## Example Actions
+## Expected outcome
 
-```
-"Explore the players table and find all columns"
-"List all foreign key relationships from the items table"
-"Analyze player inventory distribution"
-"Check for duplicate accounts or impossible data"
-```
+After using this skill, the work should leave behind one or more of these:
 
-## Prerequisites
-
-- SQL Server access
-- Database backup or read-only environment recommended
-- Understanding of game server architecture
-
-## Output Format
-
-Queries return:
-
-- Table structures and column definitions
-- Data relationships and constraints
-- Statistical analysis of data
-- Identified patterns or anomalies
-- SQL queries for further investigation
-
-## Safety Notes
-
-- Always work on backups when possible
-- Avoid destructive queries unless explicitly requested
-- Document findings for knowledge base
-- Report potential exploits through proper channels
+- a clearer schema map
+- validated SQL investigation notes
+- anomaly findings tied to concrete tables
+- reusable database knowledge for later tasks

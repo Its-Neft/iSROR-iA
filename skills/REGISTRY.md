@@ -1,25 +1,43 @@
 # Skills Registry
 
+This repository treats `skills/` as the canonical ISROR skill system.
+
 ## Main entry
 
 - `skills/isror-command-center`
 
-## Seed ISROR skills
+Start there unless the task already clearly belongs to a narrower domain.
 
-- `skills/isror-ai-system`
-- `skills/isror-database-explorer`
+## Core orchestration skills
+
+- `skills/isror-command-center`
 - `skills/isror-master-agent`
 - `skills/isror-system-discovery`
 - `skills/isror-tool-generator`
 
-## Seed Silkroad reference skills
+## Domain skills
 
+- `skills/isror-database-explorer`
+- `skills/isror-vanguard-engineering`
+- `skills/isror-quest-event-intelligence`
+
+## Reference skills
+
+- `skills/jmxpack-format-reference`
+- `skills/joymax-file-format-reference`
 - `skills/silkroad-packet-reference`
 - `skills/silkroad-script-ui-reference`
 - `skills/silkroad-security-reference`
-- `skills/jmxpack-format-reference`
-- `skills/joymax-file-format-reference`
+
+## Archive
+
+- `skills/isror-ai-system`
+
+Keep this only as a legacy framework map and migration source. Do not use it as the default entry point for new work.
 
 ## Usage rule
 
-Start with the command center skill, then route into a narrower skill only when the task clearly needs it.
+1. Start with `isror-command-center`.
+2. Route into one focused skill once the domain is clear.
+3. Use `isror-master-agent` only for cross-domain investigations.
+4. Use `isror-ai-system` only when mining or migrating legacy material.

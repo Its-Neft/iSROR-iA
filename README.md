@@ -11,6 +11,18 @@ This repository is meant to become a long-term operating system for:
 - client data resolution through `SILKROAD_R_CLIENT`
 - reusable knowledge capture
 
+## Canonical skill system
+
+This repository now treats `skills/` as a consolidated ISROR skill system with one main entry point and a small set of focused companion skills.
+
+- Main entry: `skills/isror-command-center`
+- Core orchestration: `isror-master-agent`, `isror-system-discovery`, `isror-tool-generator`
+- Domain specialization: `isror-database-explorer`, `isror-vanguard-engineering`, `isror-quest-event-intelligence`
+- Silkroad references: packet, script UI, security, JMXPACK, Joymax formats
+- Legacy archive: `skills/isror-ai-system`
+
+See `skills/REGISTRY.md` for the current routing model.
+
 ## Core layout
 
 - `skills/`: reusable task instructions and reference skills

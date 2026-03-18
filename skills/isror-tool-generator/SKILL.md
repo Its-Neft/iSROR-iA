@@ -1,82 +1,42 @@
-# ISROR Tool Generator Skill
+---
+name: isror-tool-generator
+description: Design and build reusable ISROR admin, analysis, monitoring, and safety tools across SQL, scripts, dashboards, and diagnostics. Use when the task requires turning repeated manual work or discovered server risks into a concrete internal tool with safe operating rules.
+---
 
-**Name:** ISROR AI Tool Generator  
-**Description:** Automatically generates developer tools for server management, analysis, and administration  
-**Domain:** Automated Tool Generation
+# ISROR Tool Generator
 
-## Overview
+Use this skill after the problem is understood well enough to justify automation or a reusable internal tool.
 
-This skill creates specialized tools based on identified server needs and discovered game systems.
+## Workflow
 
-## Capabilities
+1. Confirm the operational problem and the users of the tool.
+2. Identify the minimum reliable inputs, outputs, and safeguards.
+3. Choose the narrowest implementation surface: SQL, script, dashboard, or hybrid.
+4. Build for observability first, then add mutation only when justified.
+5. Document operating assumptions and capture reusable patterns.
 
-- **SQL Tool Generation**: Create admin queries and utilities
-- **Event Generators**: Build event creation and scheduling tools
-- **Admin Dashboards**: Generate status and management interfaces
-- **Exploit Detectors**: Create detection scripts for known exploits
-- **Data Migrators**: Build data transformation and migration tools
-- **Report Generators**: Create automated reporting systems
+## Good fits
 
-## When to Use
+- exploit or anomaly detectors
+- admin SQL helpers
+- event management utilities
+- dashboards and reporting scripts
+- migration and maintenance helpers
+- repeatable diagnostics for gameplay or operations issues
 
-Use this skill when you need to:
+## Rules
 
-- Generate custom admin tools
-- Create detection for known exploits
-- Build monitoring dashboards
-- Generate bulk data tools
-- Automate repetitive tasks
+- prefer read-only tooling when possible
+- add confirmations or guardrails for destructive paths
+- build around real schema and workflow constraints, not idealized ones
+- document dependencies, execution context, and rollback expectations
+- do not automate a process that is still poorly understood
 
-## Example Actions
+## Expected outcome
 
-```
-"Generate a tool to detect duplicate accounts"
-"Create an event scheduling script"
-"Build a market price monitoring dashboard"
-"Generate a PvP ranking calculator"
-"Create a guild war optimizer tool"
-```
+After using this skill, the work should leave behind one or more of these:
 
-## Tool Types
-
-### SQL Tools
-
-- Admin queries
-- Data inspection scripts
-- Performance analyzers
-- Backup utilities
-
-### Event Tools
-
-- Event schedulers
-- Notification systems
-- Automated triggers
-
-### Detection Tools
-
-- Exploit detectors
-- Cheat detection
-- Anomaly finders
-
-### Dashboards
-
-- Real-time status
-- Player activity
-- Economic indicators
-
-## Output Format
-
-Generated tools include:
-
-- Source code (SQL, JavaScript, Python)
-- Usage documentation
-- Configuration requirements
-- Safety recommendations
-- Integration points
-
-## Safety Considerations
-
-- All generated tools include safeguards
-- Destructive actions require confirmation
-- Changes are logged and reversible when possible
-- Testing recommended before deployment
+- a reusable internal tool
+- a safer workflow for recurring tasks
+- a documented operational script or query set
+- a clearer path from discovery to implementation
