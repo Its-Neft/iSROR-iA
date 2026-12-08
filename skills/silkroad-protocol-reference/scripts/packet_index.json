@@ -1,0 +1,6827 @@
+{
+  "packets": {
+    "0X6005": {
+      "opcode": "0X6005",
+      "documents": [
+        "0x2005-FRAMEWORKMSG_STATE_UPDATE.md",
+        "Global-packets.md",
+        "GLOBAL_NODE.md"
+      ],
+      "categories": [
+        "Global",
+        "Framework"
+      ],
+      "description": "### Structure\n```cs\n1    byte   updateFlag      //ServerStateUpdateFlag\nif(updateFype.HasFlag(ServerStateUpdateFlag.ServerBody))\n{\n    1   byte    iteratorFlag       //ITERATOR_BEGIN = 0\n    while(true)\n    {\n        1    byte   iteratorFlag    //ITERATOR_NEXT = 1, ITERATOR_END = 2\n        if(iteratorFlag == 2)\n            break;",
+      "packet_names": []
+    },
+    "0X9000": {
+      "opcode": "0X9000",
+      "documents": [
+        "0x5000-NETENGINEMSG_HANDSHAKE_REQ.md",
+        "Global-packets.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other",
+        "Global"
+      ],
+      "description": "### KeyRecipient (Client) -> KeySender (Server):\n```cs\n//RecipientInfo\n4   uint   dwRecipientPublic\n8   ulong  qwRecipientSignature\n```",
+      "packet_names": []
+    },
+    "0XA003": {
+      "opcode": "0XA003",
+      "documents": [
+        "0x6003-FRAMEWORKMSG_CERTIFICATION_REQ.md",
+        "Global-packets.md",
+        "Global-packets.md"
+      ],
+      "categories": [
+        "Global",
+        "Framework"
+      ],
+      "description": "Related pages\n- [FRAMEWORK_MSG_CERTIFICATION_ACK](0xA003-FRAMEWORK_MSG_CERTIFICATION_ACK.md)",
+      "packet_names": []
+    },
+    "0X2005": {
+      "opcode": "0X2005",
+      "documents": [
+        "0x6005-FRAMEWORKMSG_STATE_REQ.md",
+        "0x6005-FRAMEWORKMSG_STATE_REQ.md",
+        "Global-packets.md",
+        "GLOBAL_NODE.md"
+      ],
+      "categories": [
+        "Global",
+        "Framework"
+      ],
+      "description": "### Structure\n```cs\n1    byte   updateFlag      //ServerStateUpdateFlag\nif(updateFype.HasFlag(ServerStateUpdateFlag.ServerBody))\n{\n    1   byte    iteratorFlag       //ITERATOR_BEGIN = 0\n    while(true)\n    {\n        1    byte   iteratorFlag    //ITERATOR_NEXT = 1, ITERATOR_END = 2\n        if(iteratorFlag == 2)\n            break;",
+      "packet_names": []
+    },
+    "0X600D": {
+      "opcode": "0X600D",
+      "documents": [
+        "0x600D-FRAMEWORKMSG_MASSIVE_REQ.md",
+        "Gateway-packets.md",
+        "Global-packets.md",
+        "Global-packets.md",
+        "Global-packets.md",
+        "Global-packets.md",
+        "Global-packets.md",
+        "Global-packets.md",
+        "Silkroad-Security.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Gateway",
+        "Other",
+        "Framework",
+        "Global"
+      ],
+      "description": "```cs\nenum MassiveMsgType : byte\n{\n    Data = 0,\n    Header = 1,\n}\n```",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0XA309": {
+      "opcode": "0XA309",
+      "documents": [
+        "0x6308-FRAMEWORKMSG_PATCH_PREPARE_REQ.md"
+      ],
+      "categories": [
+        "Framework"
+      ],
+      "description": "```cs\n// Empty\n```",
+      "packet_names": []
+    },
+    "0XA308": {
+      "opcode": "0XA308",
+      "documents": [
+        "0x6308-FRAMEWORKMSG_PATCH_PREPARE_REQ.md"
+      ],
+      "categories": [
+        "Framework"
+      ],
+      "description": "```cs\n// Empty\n```",
+      "packet_names": []
+    },
+    "0X6003": {
+      "opcode": "0X6003",
+      "documents": [
+        "0xA003-FRAMEWORK_MSG_CERTIFICATION_ACK.md.md",
+        "Global-packets.md",
+        "Global-packets.md"
+      ],
+      "categories": [
+        "Global",
+        "Framework"
+      ],
+      "description": "1   byte    module.ID\n        64  string  module.Name    \n    }",
+      "packet_names": []
+    },
+    "0X7470": {
+      "opcode": "0X7470",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB470": {
+      "opcode": "0XB470",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7471": {
+      "opcode": "0X7471",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB471": {
+      "opcode": "0XB471",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7472": {
+      "opcode": "0X7472",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB472": {
+      "opcode": "0XB472",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7473": {
+      "opcode": "0X7473",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB473": {
+      "opcode": "0XB473",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7474": {
+      "opcode": "0X7474",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB474": {
+      "opcode": "0XB474",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7475": {
+      "opcode": "0X7475",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB475": {
+      "opcode": "0XB475",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7476": {
+      "opcode": "0X7476",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB476": {
+      "opcode": "0XB476",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7477": {
+      "opcode": "0X7477",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB477": {
+      "opcode": "0XB477",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7478": {
+      "opcode": "0X7478",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB478": {
+      "opcode": "0XB478",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X747A": {
+      "opcode": "0X747A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB47A": {
+      "opcode": "0XB47A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X747B": {
+      "opcode": "0X747B",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB47B": {
+      "opcode": "0XB47B",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X747C": {
+      "opcode": "0X747C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB47C": {
+      "opcode": "0XB47C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X747D": {
+      "opcode": "0X747D",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ACADEMY_MATCHING_LIST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB47D": {
+      "opcode": "0XB47D",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ACADEMY_MATCHING_LIST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X747E": {
+      "opcode": "0X747E",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB47E": {
+      "opcode": "0XB47E",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X347F": {
+      "opcode": "0X347F",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7483": {
+      "opcode": "0X7483",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB483": {
+      "opcode": "0XB483",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3C80": {
+      "opcode": "0X3C80",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ACADEMY_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3C81": {
+      "opcode": "0X3C81",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3C82": {
+      "opcode": "0X3C82",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3C86": {
+      "opcode": "0X3C86",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3C87": {
+      "opcode": "0X3C87",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7150": {
+      "opcode": "0X7150",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB150": {
+      "opcode": "0XB150",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7151": {
+      "opcode": "0X7151",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB151": {
+      "opcode": "0XB151",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7155": {
+      "opcode": "0X7155",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB155": {
+      "opcode": "0XB155",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3156": {
+      "opcode": "0X3156",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7157": {
+      "opcode": "0X7157",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ALCHEMY_DISMANTLE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB157": {
+      "opcode": "0XB157",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ALCHEMY_DISMANTLE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X716A": {
+      "opcode": "0X716A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB16A": {
+      "opcode": "0XB16A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X6103": {
+      "opcode": "0X6103",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_AUTH.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XA103": {
+      "opcode": "0XA103",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_AUTH.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X34D2": {
+      "opcode": "0X34D2",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_BARENA_OPERATION.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X74D3": {
+      "opcode": "0X74D3",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X6314": {
+      "opcode": "0X6314",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CAS_CLIENT.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XA314": {
+      "opcode": "0XA314",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CAS_CLIENT.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X6315": {
+      "opcode": "0X6315",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CAS_SERVER_REQUEST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X6316": {
+      "opcode": "0X6316",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CAS_SERVER_RESPONSE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70A7": {
+      "opcode": "0X70A7",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_BODYSTATE_REQUEST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X304E": {
+      "opcode": "0X304E",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_INFO_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3056": {
+      "opcode": "0X3056",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_EXP_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7001": {
+      "opcode": "0X7001",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_SELECTION_JOIN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB001": {
+      "opcode": "0XB001",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_SELECTION_JOIN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7007": {
+      "opcode": "0X7007",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_SELECTION_ACTION.md",
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Agent",
+        "Economy"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB007": {
+      "opcode": "0XB007",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_SELECTION_ACTION.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7450": {
+      "opcode": "0X7450",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_SELECTION_RENAME.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB450": {
+      "opcode": "0XB450",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHARACTER_SELECTION_RENAME.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7025": {
+      "opcode": "0X7025",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHAT.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB025": {
+      "opcode": "0XB025",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHAT.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3026": {
+      "opcode": "0X3026",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHAT_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X302D": {
+      "opcode": "0X302D",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CHAT_RESTRICT.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7302": {
+      "opcode": "0X7302",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB302": {
+      "opcode": "0XB302",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3303": {
+      "opcode": "0X3303",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7304": {
+      "opcode": "0X7304",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB304": {
+      "opcode": "0XB304",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3305": {
+      "opcode": "0X3305",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7308": {
+      "opcode": "0X7308",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB308": {
+      "opcode": "0XB308",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7309": {
+      "opcode": "0X7309",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB309": {
+      "opcode": "0XB309",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X730A": {
+      "opcode": "0X730A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB30A": {
+      "opcode": "0XB30A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X730B": {
+      "opcode": "0X730B",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB30B": {
+      "opcode": "0XB30B",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X730C": {
+      "opcode": "0X730C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB30C": {
+      "opcode": "0XB30C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X730D": {
+      "opcode": "0X730D",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB30D": {
+      "opcode": "0XB30D",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7158": {
+      "opcode": "0X7158",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7506": {
+      "opcode": "0X7506",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_DETAIL.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB506": {
+      "opcode": "0XB506",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_DETAIL.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7507": {
+      "opcode": "0X7507",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_CLOSE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB507": {
+      "opcode": "0XB507",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_CLOSE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7508": {
+      "opcode": "0X7508",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_REGISTER.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB508": {
+      "opcode": "0XB508",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_REGISTER.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7509": {
+      "opcode": "0X7509",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_UNREGISTER.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB509": {
+      "opcode": "0XB509",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_UNREGISTER.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X750A": {
+      "opcode": "0X750A",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_BUY.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB50A": {
+      "opcode": "0XB50A",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_BUY.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X750B": {
+      "opcode": "0X750B",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_SETTLE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB50B": {
+      "opcode": "0XB50B",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_SETTLE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X750C": {
+      "opcode": "0X750C",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_SEARCH.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB50C": {
+      "opcode": "0XB50C",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_SEARCH.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X350D": {
+      "opcode": "0X350D",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X750E": {
+      "opcode": "0X750E",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_LIST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB50E": {
+      "opcode": "0XB50E",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_LIST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3530": {
+      "opcode": "0X3530",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_BUFF_ADD.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3531": {
+      "opcode": "0X3531",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_BUFF_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3532": {
+      "opcode": "0X3532",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_CONSIGNMENT_BUFF_REMOVE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70C5": {
+      "opcode": "0X70C5",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0C5": {
+      "opcode": "0XB0C5",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70C6": {
+      "opcode": "0X70C6",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0C6": {
+      "opcode": "0XB0C6",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70C7": {
+      "opcode": "0X70C7",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0C7": {
+      "opcode": "0XB0C7",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30C8": {
+      "opcode": "0X30C8",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30C9": {
+      "opcode": "0X30C9",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30CA": {
+      "opcode": "0X30CA",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70CB": {
+      "opcode": "0X70CB",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0CB": {
+      "opcode": "0XB0CB",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7116": {
+      "opcode": "0X7116",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB116": {
+      "opcode": "0XB116",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7117": {
+      "opcode": "0X7117",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB117": {
+      "opcode": "0XB117",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7420": {
+      "opcode": "0X7420",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB420": {
+      "opcode": "0XB420",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7021": {
+      "opcode": "0X7021",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ENTITY_MOVEMENT.md",
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Agent",
+        "Economy"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB021": {
+      "opcode": "0XB021",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ENTITY_MOVEMENT.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB070": {
+      "opcode": "0XB070",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ENTITY_SKILL_CAST_BEGIN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB071": {
+      "opcode": "0XB071",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ENTITY_SKILL_CAST_END.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0BD": {
+      "opcode": "0XB0BD",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB072": {
+      "opcode": "0XB072",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30BF": {
+      "opcode": "0X30BF",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ENTITY_STATE_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3020": {
+      "opcode": "0X3020",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ENVIRONMENT_CELESTIAL_POSITION.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3027": {
+      "opcode": "0X3027",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ENVIRONMENT_CELESTIAL_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3809": {
+      "opcode": "0X3809",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_ENVIRONMENT_WEATHER_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7081": {
+      "opcode": "0X7081",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_START.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB081": {
+      "opcode": "0XB081",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_START.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7082": {
+      "opcode": "0X7082",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_CONFIRM.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB082": {
+      "opcode": "0XB082",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_CONFIRM.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7083": {
+      "opcode": "0X7083",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_APPROVE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB083": {
+      "opcode": "0XB083",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_APPROVE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7084": {
+      "opcode": "0X7084",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_CANCEL.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB084": {
+      "opcode": "0XB084",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_CANCEL.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3085": {
+      "opcode": "0X3085",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_STARTED.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3086": {
+      "opcode": "0X3086",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_CONFIRMED.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3087": {
+      "opcode": "0X3087",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_APPROVED.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3088": {
+      "opcode": "0X3088",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_CANCELED.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3089": {
+      "opcode": "0X3089",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X308C": {
+      "opcode": "0X308C",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_EXCHANGE_UPDATE_ITEMS.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7519": {
+      "opcode": "0X7519",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB519": {
+      "opcode": "0XB519",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X751A": {
+      "opcode": "0X751A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB51A": {
+      "opcode": "0XB51A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X741A": {
+      "opcode": "0X741A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X751C": {
+      "opcode": "0X751C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB51C": {
+      "opcode": "0XB51C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X751D": {
+      "opcode": "0X751D",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB51D": {
+      "opcode": "0XB51D",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X351E": {
+      "opcode": "0X351E",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X34B1": {
+      "opcode": "0X34B1",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_FLAGWAR_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X74B2": {
+      "opcode": "0X74B2",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7516": {
+      "opcode": "0X7516",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_FRPVP_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB516": {
+      "opcode": "0XB516",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_FRPVP_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X300C": {
+      "opcode": "0X300C",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_GAME_NOTIFY.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3012": {
+      "opcode": "0X3012",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3014": {
+      "opcode": "0X3014",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3080": {
+      "opcode": "0X3080",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X35B5": {
+      "opcode": "0X35B5",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X35B6": {
+      "opcode": "0X35B6",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X34BE": {
+      "opcode": "0X34BE",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70EA": {
+      "opcode": "0X70EA",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_GUIDE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0EA": {
+      "opcode": "0XB0EA",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_GUIDE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30EF": {
+      "opcode": "0X30EF",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70F0": {
+      "opcode": "0X70F0",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0F0": {
+      "opcode": "0XB0F0",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70F1": {
+      "opcode": "0X70F1",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0F1": {
+      "opcode": "0XB0F1",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70F2": {
+      "opcode": "0X70F2",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0F2": {
+      "opcode": "0XB0F2",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70F3": {
+      "opcode": "0X70F3",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0F3": {
+      "opcode": "0XB0F3",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70F4": {
+      "opcode": "0X70F4",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0F4": {
+      "opcode": "0XB0F4",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X38F5": {
+      "opcode": "0X38F5",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70F6": {
+      "opcode": "0X70F6",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0F6": {
+      "opcode": "0XB0F6",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0F8": {
+      "opcode": "0XB0F8",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70F9": {
+      "opcode": "0X70F9",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0F9": {
+      "opcode": "0XB0F9",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70FA": {
+      "opcode": "0X70FA",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0FA": {
+      "opcode": "0XB0FA",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70FB": {
+      "opcode": "0X70FB",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0FB": {
+      "opcode": "0XB0FB",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70FC": {
+      "opcode": "0X70FC",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0FC": {
+      "opcode": "0XB0FC",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70FD": {
+      "opcode": "0X70FD",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0FD": {
+      "opcode": "0XB0FD",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70FF": {
+      "opcode": "0X70FF",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0FF": {
+      "opcode": "0XB0FF",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30FF": {
+      "opcode": "0X30FF",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_GUILD_ENTITY_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3100": {
+      "opcode": "0X3100",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X34B3": {
+      "opcode": "0X34B3",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_GUILD_INFO_BEGIN.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3101": {
+      "opcode": "0X3101",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_GUILD_INFO_DATA.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X34B4": {
+      "opcode": "0X34B4",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_GUILD_INFO_END.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3102": {
+      "opcode": "0X3102",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3103": {
+      "opcode": "0X3103",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7103": {
+      "opcode": "0X7103",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB103": {
+      "opcode": "0XB103",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7104": {
+      "opcode": "0X7104",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB104": {
+      "opcode": "0XB104",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7105": {
+      "opcode": "0X7105",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB105": {
+      "opcode": "0XB105",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7106": {
+      "opcode": "0X7106",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB106": {
+      "opcode": "0XB106",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7107": {
+      "opcode": "0X7107",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB107": {
+      "opcode": "0XB107",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3908": {
+      "opcode": "0X3908",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3109": {
+      "opcode": "0X3109",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7110": {
+      "opcode": "0X7110",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB110": {
+      "opcode": "0XB110",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7112": {
+      "opcode": "0X7112",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB112": {
+      "opcode": "0XB112",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7113": {
+      "opcode": "0X7113",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB113": {
+      "opcode": "0XB113",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7114": {
+      "opcode": "0X7114",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB114": {
+      "opcode": "0XB114",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7250": {
+      "opcode": "0X7250",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB250": {
+      "opcode": "0XB250",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7251": {
+      "opcode": "0X7251",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB251": {
+      "opcode": "0XB251",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7252": {
+      "opcode": "0X7252",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB252": {
+      "opcode": "0XB252",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3253": {
+      "opcode": "0X3253",
+      "documents": [
+        "Agent-packets.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3254": {
+      "opcode": "0X3254",
+      "documents": [
+        "Agent-packets.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3255": {
+      "opcode": "0X3255",
+      "documents": [
+        "Agent-packets.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X7256": {
+      "opcode": "0X7256",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB256": {
+      "opcode": "0XB256",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3256": {
+      "opcode": "0X3256",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3257": {
+      "opcode": "0X3257",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7258": {
+      "opcode": "0X7258",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7259": {
+      "opcode": "0X7259",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X725A": {
+      "opcode": "0X725A",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7501": {
+      "opcode": "0X7501",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB501": {
+      "opcode": "0XB501",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3038": {
+      "opcode": "0X3038",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_INVENTORY_ENTITY_EQUIP.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3039": {
+      "opcode": "0X3039",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_INVENTORY_ENTITY_UNEQUIP.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3040": {
+      "opcode": "0X3040",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3041": {
+      "opcode": "0X3041",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_INVENTORY_ENTITY_EQUIP_TIMER_START.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3042": {
+      "opcode": "0X3042",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3047": {
+      "opcode": "0X3047",
+      "documents": [
+        "Agent-packets.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3048": {
+      "opcode": "0X3048",
+      "documents": [
+        "Agent-packets.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3049": {
+      "opcode": "0X3049",
+      "documents": [
+        "Agent-packets.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other"
+      ],
+      "description": "### Academy",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3052": {
+      "opcode": "0X3052",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3092": {
+      "opcode": "0X3092",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3201": {
+      "opcode": "0X3201",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7034": {
+      "opcode": "0X7034",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB034": {
+      "opcode": "0XB034",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X703C": {
+      "opcode": "0X703C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB03C": {
+      "opcode": "0XB03C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X703E": {
+      "opcode": "0X703E",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB03E": {
+      "opcode": "0XB03E",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X703F": {
+      "opcode": "0X703F",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB03F": {
+      "opcode": "0XB03F",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X704C": {
+      "opcode": "0X704C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB04C": {
+      "opcode": "0XB04C",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30E0": {
+      "opcode": "0X30E0",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70E1": {
+      "opcode": "0X70E1",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_JOB_JOIN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0E1": {
+      "opcode": "0XB0E1",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_JOB_JOIN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70E2": {
+      "opcode": "0X70E2",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_JOB_LEAVE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0E2": {
+      "opcode": "0XB0E2",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_JOB_LEAVE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70E3": {
+      "opcode": "0X70E3",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0E3": {
+      "opcode": "0XB0E3",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70E4": {
+      "opcode": "0X70E4",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0E4": {
+      "opcode": "0XB0E4",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70E5": {
+      "opcode": "0X70E5",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0E5": {
+      "opcode": "0XB0E5",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70E6": {
+      "opcode": "0X70E6",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0E6": {
+      "opcode": "0XB0E6",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30E6": {
+      "opcode": "0X30E6",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_JOB_UPDATE_EXP.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30E7": {
+      "opcode": "0X30E7",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30E8": {
+      "opcode": "0X30E8",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X74D4": {
+      "opcode": "0X74D4",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_JOB_EXPORT_DETAIL.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB4D4": {
+      "opcode": "0XB4D4",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_JOB_EXPORT_DETAIL.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X34D5": {
+      "opcode": "0X34D5",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7005": {
+      "opcode": "0X7005",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_LOGOUT.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB005": {
+      "opcode": "0XB005",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_LOGOUT.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7006": {
+      "opcode": "0X7006",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_LOGOUT_CANCEL.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB006": {
+      "opcode": "0XB006",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_LOGOUT_CANCEL.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X300A": {
+      "opcode": "0X300A",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_LOGUT_SUCCESS.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X34A9": {
+      "opcode": "0X34A9",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X34AA": {
+      "opcode": "0X34AA",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3405": {
+      "opcode": "0X3405",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7010": {
+      "opcode": "0X7010",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_OPERATOR_COMMAND.md",
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Agent",
+        "Economy"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB010": {
+      "opcode": "0XB010",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_OPERATOR_COMMAND.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7060": {
+      "opcode": "0X7060",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_CREATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB060": {
+      "opcode": "0XB060",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_CREATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7061": {
+      "opcode": "0X7061",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_LEAVE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB061": {
+      "opcode": "0XB061",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7062": {
+      "opcode": "0X7062",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_INVITE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB062": {
+      "opcode": "0XB062",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_INVITE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7063": {
+      "opcode": "0X7063",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_KICK.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB063": {
+      "opcode": "0XB063",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3864": {
+      "opcode": "0X3864",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3865": {
+      "opcode": "0X3865",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3065": {
+      "opcode": "0X3065",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_CREATED_FROM_MATCHING.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB067": {
+      "opcode": "0XB067",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3068": {
+      "opcode": "0X3068",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_DISTRIBUTION.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7069": {
+      "opcode": "0X7069",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_FORM.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB069": {
+      "opcode": "0XB069",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_FORM.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X706A": {
+      "opcode": "0X706A",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_CHANGE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB06A": {
+      "opcode": "0XB06A",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_CHANGE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X706B": {
+      "opcode": "0X706B",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_DELETE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB06B": {
+      "opcode": "0XB06B",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_DELETE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X706C": {
+      "opcode": "0X706C",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_LIST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB06C": {
+      "opcode": "0XB06C",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_LIST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X706D": {
+      "opcode": "0X706D",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_JOIN.md",
+        "AGENT_PARTY_MATCHING_PLAYER_JOIN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB06D": {
+      "opcode": "0XB06D",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_JOIN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X306E": {
+      "opcode": "0X306E",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_PARTY_MATCHING_PLAYER_JOIN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30CD": {
+      "opcode": "0X30CD",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30CE": {
+      "opcode": "0X30CE",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30D3": {
+      "opcode": "0X30D3",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30D4": {
+      "opcode": "0X30D4",
+      "documents": [
+        "Agent-packets.md",
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30D5": {
+      "opcode": "0X30D5",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30D6": {
+      "opcode": "0X30D6",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30D7": {
+      "opcode": "0X30D7",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70D8": {
+      "opcode": "0X70D8",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0D8": {
+      "opcode": "0XB0D8",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70D9": {
+      "opcode": "0X70D9",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0D9": {
+      "opcode": "0XB0D9",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30DA": {
+      "opcode": "0X30DA",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70DB": {
+      "opcode": "0X70DB",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0DB": {
+      "opcode": "0XB0DB",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30DC": {
+      "opcode": "0X30DC",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30EC": {
+      "opcode": "0X30EC",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3514": {
+      "opcode": "0X3514",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7515": {
+      "opcode": "0X7515",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3515": {
+      "opcode": "0X3515",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3CA2": {
+      "opcode": "0X3CA2",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X705D": {
+      "opcode": "0X705D",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB05D": {
+      "opcode": "0XB05D",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X705E": {
+      "opcode": "0X705E",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB05E": {
+      "opcode": "0XB05E",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X385F": {
+      "opcode": "0X385F",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_SIEGE_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7118": {
+      "opcode": "0X7118",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB118": {
+      "opcode": "0XB118",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7119": {
+      "opcode": "0X7119",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB119": {
+      "opcode": "0XB119",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X711A": {
+      "opcode": "0X711A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB11A": {
+      "opcode": "0XB11A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3120": {
+      "opcode": "0X3120",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7121": {
+      "opcode": "0X7121",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB121": {
+      "opcode": "0XB121",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3153": {
+      "opcode": "0X3153",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3154": {
+      "opcode": "0X3154",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70A1": {
+      "opcode": "0X70A1",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0A1": {
+      "opcode": "0XB0A1",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70A2": {
+      "opcode": "0X70A2",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_SKILL_MASTERY_LEARN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0A2": {
+      "opcode": "0XB0A2",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_SKILL_MASTERY_LEARN.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7202": {
+      "opcode": "0X7202",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB202": {
+      "opcode": "0XB202",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7203": {
+      "opcode": "0X7203",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB203": {
+      "opcode": "0XB203",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X3204": {
+      "opcode": "0X3204",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70B1": {
+      "opcode": "0X70B1",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_CREATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0B1": {
+      "opcode": "0XB0B1",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_CREATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70B2": {
+      "opcode": "0X70B2",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_DESTROY.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0B2": {
+      "opcode": "0XB0B2",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_DESTROY.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70B3": {
+      "opcode": "0X70B3",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_TALK.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0B3": {
+      "opcode": "0XB0B3",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_TALK.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70B4": {
+      "opcode": "0X70B4",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_BUY.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0B4": {
+      "opcode": "0XB0B4",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_BUY.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70B5": {
+      "opcode": "0X70B5",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_LEAVE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0B5": {
+      "opcode": "0XB0B5",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_LEAVE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30B7": {
+      "opcode": "0X30B7",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_ENTITY_ACTION.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30B8": {
+      "opcode": "0X30B8",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_ENTITY_CREATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30B9": {
+      "opcode": "0X30B9",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_ENTITY_DESTROY.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X70BA": {
+      "opcode": "0X70BA",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB0BA": {
+      "opcode": "0XB0BA",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X30BB": {
+      "opcode": "0X30BB",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_STALL_ENTITY_NAME.md",
+        "AGENT_STALL_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X74DF": {
+      "opcode": "0X74DF",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_TAP_INFO.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB4DF": {
+      "opcode": "0XB4DF",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_TAP_INFO.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X74E0": {
+      "opcode": "0X74E0",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_TAP_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB4E0": {
+      "opcode": "0XB4E0",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_TAP_UPDATE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X34E1": {
+      "opcode": "0X34E1",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_TAP_ICON.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X7059": {
+      "opcode": "0X7059",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB059": {
+      "opcode": "0XB059",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X705A": {
+      "opcode": "0X705A",
+      "documents": [
+        "Agent-packets.md",
+        "AGENT_TELEPORT_USE.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB05A": {
+      "opcode": "0XB05A",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X705B": {
+      "opcode": "0X705B",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0XB05B": {
+      "opcode": "0XB05B",
+      "documents": [
+        "Agent-packets.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "### Academy",
+      "packet_names": []
+    },
+    "0X74D2": {
+      "opcode": "0X74D2",
+      "documents": [
+        "AGENT_BARENA_REQUEST.md"
+      ],
+      "categories": [
+        "Agent"
+      ],
+      "description": "```csharp\n1    byte   register // 1 = Register, 2 = Cancel\nif (register == 1)\n{\n    1    byte   barenaGameType\n    1    byte   barenaMatchType\n}\n```\n***",
+      "packet_names": []
+    },
+    "0X8000": {
+      "opcode": "0X8000",
+      "documents": [
+        "AGENT_ENTITY_MOVEMENT.md",
+        "AGENT_ENTITY_MOVEMENT.md",
+        "AGENT_ENTITY_MOVEMENT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "PartyMemberInfo.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Agent",
+        "Other",
+        "Party"
+      ],
+      "description": "```csharp\n1   byte    unkByte0 // Always 1\n1   ushort  movement.RegionID\nif(movement.RegionID & 0x8000) // IsDungeon\n{\n    4   int     movement.PosX\n    4   int     movement.PosY\n    4   int     movement.PosZ\n}\nelse\n{\n    2   short   movement.PosX\n    2   short   movement.PosY\n    2   short   movement.PosZ\n}\n```",
+      "packet_names": []
+    },
+    "0X3C2B": {
+      "opcode": "0X3C2B",
+      "documents": [
+        "AGENT_STALL_UPDATE.md",
+        "AGENT_STALL_UPDATE.md",
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Agent",
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X2006": {
+      "opcode": "0X2006",
+      "documents": [
+        "ChatErrorCode.md"
+      ],
+      "categories": [
+        "Communication"
+      ],
+      "description": "/// <summary>\n    /// [%s]'s whisper function is turn off.\n    /// </summary>\n    UIIT_CHATERR_YOU_ARE_SQUELCHED = 0x2006,",
+      "packet_names": []
+    },
+    "0X2008": {
+      "opcode": "0X2008",
+      "documents": [
+        "ChatErrorCode.md"
+      ],
+      "categories": [
+        "Communication"
+      ],
+      "description": "/// <summary>\n    /// [%s]'s whisper function is turn off.\n    /// </summary>\n    UIIT_CHATERR_YOU_ARE_SQUELCHED = 0x2006,",
+      "packet_names": []
+    },
+    "0X200A": {
+      "opcode": "0X200A",
+      "documents": [
+        "ChatErrorCode.md"
+      ],
+      "categories": [
+        "Communication"
+      ],
+      "description": "/// <summary>\n    /// [%s]'s whisper function is turn off.\n    /// </summary>\n    UIIT_CHATERR_YOU_ARE_SQUELCHED = 0x2006,",
+      "packet_names": []
+    },
+    "0X200B": {
+      "opcode": "0X200B",
+      "documents": [
+        "ChatErrorCode.md"
+      ],
+      "categories": [
+        "Communication"
+      ],
+      "description": "/// <summary>\n    /// [%s]'s whisper function is turn off.\n    /// </summary>\n    UIIT_CHATERR_YOU_ARE_SQUELCHED = 0x2006,",
+      "packet_names": []
+    },
+    "0X200C": {
+      "opcode": "0X200C",
+      "documents": [
+        "ChatErrorCode.md"
+      ],
+      "categories": [
+        "Communication"
+      ],
+      "description": "/// <summary>\n    /// [%s]'s whisper function is turn off.\n    /// </summary>\n    UIIT_CHATERR_YOU_ARE_SQUELCHED = 0x2006,",
+      "packet_names": []
+    },
+    "0X200D": {
+      "opcode": "0X200D",
+      "documents": [
+        "ChatErrorCode.md"
+      ],
+      "categories": [
+        "Communication"
+      ],
+      "description": "/// <summary>\n    /// [%s]'s whisper function is turn off.\n    /// </summary>\n    UIIT_CHATERR_YOU_ARE_SQUELCHED = 0x2006,",
+      "packet_names": []
+    },
+    "0X200E": {
+      "opcode": "0X200E",
+      "documents": [
+        "ChatErrorCode.md"
+      ],
+      "categories": [
+        "Communication"
+      ],
+      "description": "/// <summary>\n    /// [%s]'s whisper function is turn off.\n    /// </summary>\n    UIIT_CHATERR_YOU_ARE_SQUELCHED = 0x2006,",
+      "packet_names": []
+    },
+    "0X7008": {
+      "opcode": "0X7008",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X700A": {
+      "opcode": "0X700A",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X700B": {
+      "opcode": "0X700B",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X700D": {
+      "opcode": "0X700D",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X700F": {
+      "opcode": "0X700F",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X7017": {
+      "opcode": "0X7017",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X7018": {
+      "opcode": "0X7018",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X7019": {
+      "opcode": "0X7019",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X701A": {
+      "opcode": "0X701A",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X701B": {
+      "opcode": "0X701B",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X701C": {
+      "opcode": "0X701C",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X701D": {
+      "opcode": "0X701D",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X701E": {
+      "opcode": "0X701E",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X701F": {
+      "opcode": "0X701F",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X7020": {
+      "opcode": "0X7020",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X7022": {
+      "opcode": "0X7022",
+      "documents": [
+        "ConsignmentErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// You have no or insufficient deposit to register the item(s).\n    /// </summary>\n    UIIT_STT_OPEN_MARKET_ENTER_ERROR = 0x7008,",
+      "packet_names": []
+    },
+    "0X6004": {
+      "opcode": "0X6004",
+      "documents": [
+        "Download-packets.md",
+        "DOWNLOAD_FILE.md"
+      ],
+      "categories": [
+        "Download"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6004](DOWNLOAD_FILE#request) | C → S | CLIENT_DOWNLOAD_FILE_REQUEST\n[0x1001](DOWNLOAD_FILE#chunk) | S → C | CLIENT_DOWNLOAD_FILE_CHUNK\n[0xA004](DOWNLOAD_FILE#complete) | S → C | CLIENT_DOWNLOAD_FILE_COMPLETE",
+      "packet_names": []
+    },
+    "0X1001": {
+      "opcode": "0X1001",
+      "documents": [
+        "Download-packets.md",
+        "DOWNLOAD_FILE.md"
+      ],
+      "categories": [
+        "Download"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6004](DOWNLOAD_FILE#request) | C → S | CLIENT_DOWNLOAD_FILE_REQUEST\n[0x1001](DOWNLOAD_FILE#chunk) | S → C | CLIENT_DOWNLOAD_FILE_CHUNK\n[0xA004](DOWNLOAD_FILE#complete) | S → C | CLIENT_DOWNLOAD_FILE_COMPLETE",
+      "packet_names": []
+    },
+    "0XA004": {
+      "opcode": "0XA004",
+      "documents": [
+        "Download-packets.md",
+        "DOWNLOAD_FILE.md"
+      ],
+      "categories": [
+        "Download"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6004](DOWNLOAD_FILE#request) | C → S | CLIENT_DOWNLOAD_FILE_REQUEST\n[0x1001](DOWNLOAD_FILE#chunk) | S → C | CLIENT_DOWNLOAD_FILE_CHUNK\n[0xA004](DOWNLOAD_FILE#complete) | S → C | CLIENT_DOWNLOAD_FILE_COMPLETE",
+      "packet_names": []
+    },
+    "0X8006": {
+      "opcode": "0X8006",
+      "documents": [
+        "FRPVPErrorCode.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n    /// Cannot enter Free PvP mode while in Job mode.\n    /// </summary>\n    UIIT_MGS_ERR_FRPVP_JOB_STATE = 0x8007,",
+      "packet_names": []
+    },
+    "0X8007": {
+      "opcode": "0X8007",
+      "documents": [
+        "FRPVPErrorCode.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n    /// Cannot enter Free PvP mode while in Job mode.\n    /// </summary>\n    UIIT_MGS_ERR_FRPVP_JOB_STATE = 0x8007,",
+      "packet_names": []
+    },
+    "0X8008": {
+      "opcode": "0X8008",
+      "documents": [
+        "FRPVPErrorCode.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n    /// Cannot enter Free PvP mode while in Job mode.\n    /// </summary>\n    UIIT_MGS_ERR_FRPVP_JOB_STATE = 0x8007,",
+      "packet_names": []
+    },
+    "0X8009": {
+      "opcode": "0X8009",
+      "documents": [
+        "FRPVPErrorCode.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n    /// Cannot enter Free PvP mode while in Job mode.\n    /// </summary>\n    UIIT_MGS_ERR_FRPVP_JOB_STATE = 0x8007,",
+      "packet_names": []
+    },
+    "0X800A": {
+      "opcode": "0X800A",
+      "documents": [
+        "FRPVPErrorCode.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n    /// Cannot enter Free PvP mode while in Job mode.\n    /// </summary>\n    UIIT_MGS_ERR_FRPVP_JOB_STATE = 0x8007,",
+      "packet_names": []
+    },
+    "0X800B": {
+      "opcode": "0X800B",
+      "documents": [
+        "FRPVPErrorCode.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n    /// Cannot enter Free PvP mode while in Job mode.\n    /// </summary>\n    UIIT_MGS_ERR_FRPVP_JOB_STATE = 0x8007,",
+      "packet_names": []
+    },
+    "0X6100": {
+      "opcode": "0X6100",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_PATCH.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0XA100": {
+      "opcode": "0XA100",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_PATCH.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0X6104": {
+      "opcode": "0X6104",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_NOTICE.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0XA104": {
+      "opcode": "0XA104",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_NOTICE.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0X6101": {
+      "opcode": "0X6101",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_SHARD_LIST.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0XA101": {
+      "opcode": "0XA101",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_SHARD_LIST.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Gateway",
+        "Other"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0X6106": {
+      "opcode": "0X6106",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_SHARD_LIST.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0XA106": {
+      "opcode": "0XA106",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_SHARD_LIST.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0X6102": {
+      "opcode": "0X6102",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_LOGIN.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0X2322": {
+      "opcode": "0X2322",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_LOGIN.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0X6323": {
+      "opcode": "0X6323",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_LOGIN.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0XA323": {
+      "opcode": "0XA323",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_LOGIN.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0XA102": {
+      "opcode": "0XA102",
+      "documents": [
+        "Gateway-packets.md",
+        "GATEWAY_LOGIN.md"
+      ],
+      "categories": [
+        "Gateway"
+      ],
+      "description": "### Patch\n Opcode | Direction | Name |\n------ | --------- | ---- |\n[0x6100](GATEWAY_PATCH#request) | C → S | CLIENT_GATEWAY_PATCH_REQUEST ([Encrypted](silkroad-security))\n[0xA100](GATEWAY_PATCH#response) | S → C | SERVER_GATEWAY_PATCH_RESPONSE ([Massive](0x600D))\n### Notice (News)\nOpcode | Direction | Name |\n------ | --------- | ---- |\n[0x6104](GATEWAY_NOTICE#request) | C → S | CLIENT_GATEWAY_NOTICE_REQUEST\n[0xA104](GATEWAY_NOTICE#response) | S → C | SERVER_GATEWAY_NOTICE_RESPONSE",
+      "packet_names": []
+    },
+    "0X5000": {
+      "opcode": "0X5000",
+      "documents": [
+        "Global-packets.md",
+        "Global-packets.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other",
+        "Global"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X2001": {
+      "opcode": "0X2001",
+      "documents": [
+        "Global-packets.md",
+        "Global-packets.md",
+        "Global-packets.md",
+        "Global-packets.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other",
+        "Global"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X2002": {
+      "opcode": "0X2002",
+      "documents": [
+        "Global-packets.md",
+        "Global-packets.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other",
+        "Global"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X6008": {
+      "opcode": "0X6008",
+      "documents": [
+        "Global-packets.md",
+        "Global-packets.md"
+      ],
+      "categories": [
+        "Global"
+      ],
+      "description": "",
+      "packet_names": []
+    },
+    "0XA008": {
+      "opcode": "0XA008",
+      "documents": [
+        "Global-packets.md",
+        "Global-packets.md"
+      ],
+      "categories": [
+        "Global"
+      ],
+      "description": "",
+      "packet_names": []
+    },
+    "0X2209": {
+      "opcode": "0X2209",
+      "documents": [
+        "Global-packets.md",
+        "Global-packets.md"
+      ],
+      "categories": [
+        "Global"
+      ],
+      "description": "",
+      "packet_names": []
+    },
+    "0X0200": {
+      "opcode": "0X0200",
+      "documents": [
+        "JMXPACK.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "```csharp\npublic struct PackFileHeader\n{\n    30  char[]  Header          //JoyMax File Manager!\n    4   uint    Version         //0x02000001\n    1   byte    Encrypted\n    16  byte[]  Verify          // Used to test the blowfish key\n    205 byte[]  reserved        // Unused\n}",
+      "packet_names": []
+    },
+    "0X1000": {
+      "opcode": "0X1000",
+      "documents": [
+        "JMXVBMS.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVRES.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "//ResHeader\n4   uint    header.MaterialOffset\n4   uint    header.MeshOffset\n4   uint    header.SkeletonOffset\n4   uint    header.AnimationOffset\n4   uint    header.PrimMeshGroupOffset\n4   uint    header.PrimAniGroupOffset\n4   uint    header.ModPaletteOffset\n4   uint    header.CollisionOffset\n4   uint    header.PrimMeshFlag\n4   uint    header.ModDataFlag\n4   uint    header.Int2\n4   uint    header.Int3\n4   uint    header.Int4",
+      "packet_names": []
+    },
+    "0X2000": {
+      "opcode": "0X2000",
+      "documents": [
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "ObjectType.md",
+        "ObjectType.md",
+        "ObjectType.md",
+        "ObjectType.md",
+        "ObjectType.md",
+        "ObjectType.md",
+        "ObjectType.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n        /// NPCs, Monsters, COS\n        /// </summary>\n        NPC = 0x20001,",
+      "packet_names": []
+    },
+    "0X4000": {
+      "opcode": "0X4000",
+      "documents": [
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md",
+        "JMXVBMT.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "",
+      "packet_names": []
+    },
+    "0XFFFF": {
+      "opcode": "0XFFFF",
+      "documents": [
+        "JMXVMAPO.md",
+        "JMXVMAPO.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "## *.o\n```cs\n12  char[]  Signature       //JMXVMAPO1001",
+      "packet_names": []
+    },
+    "0X0000": {
+      "opcode": "0X0000",
+      "documents": [
+        "JMXVOBJI.md",
+        "JMXVOBJI.md",
+        "JMXVOBJI.md",
+        "ModData.md",
+        "Silkroad-Security.md",
+        "Silkroad-Security.md",
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "> All *.ifo files have a header and entryCount line.",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X7DE4": {
+      "opcode": "0X7DE4",
+      "documents": [
+        "JMXVOBJI.md",
+        "JMXVOBJI.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "> All *.ifo files have a header and entryCount line.",
+      "packet_names": []
+    },
+    "0X44C4": {
+      "opcode": "0X44C4",
+      "documents": [
+        "JMXVOBJI.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "> All *.ifo files have a header and entryCount line.",
+      "packet_names": []
+    },
+    "0X4445": {
+      "opcode": "0X4445",
+      "documents": [
+        "JMXVOBJI.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "> All *.ifo files have a header and entryCount line.",
+      "packet_names": []
+    },
+    "0X4282": {
+      "opcode": "0X4282",
+      "documents": [
+        "JMXVOBJI.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "> All *.ifo files have a header and entryCount line.",
+      "packet_names": []
+    },
+    "0X3FCA": {
+      "opcode": "0X3FCA",
+      "documents": [
+        "JMXVOBJI.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "> All *.ifo files have a header and entryCount line.",
+      "packet_names": []
+    },
+    "0X1950": {
+      "opcode": "0X1950",
+      "documents": [
+        "JMXVOBJI.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "> All *.ifo files have a header and entryCount line.",
+      "packet_names": []
+    },
+    "0X0001": {
+      "opcode": "0X0001",
+      "documents": [
+        "ModData.md",
+        "ModData.md",
+        "ModData.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "ModDataTexAni = 0x00010000,\n    ModDataMultiTex = 0x00010001,\n    ModDataMultiTexRev = 0x00010002,",
+      "packet_names": []
+    },
+    "0X0003": {
+      "opcode": "0X0003",
+      "documents": [
+        "ModData.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "ModDataTexAni = 0x00010000,\n    ModDataMultiTex = 0x00010001,\n    ModDataMultiTexRev = 0x00010002,",
+      "packet_names": []
+    },
+    "0X0004": {
+      "opcode": "0X0004",
+      "documents": [
+        "ModData.md",
+        "ModData.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "ModDataTexAni = 0x00010000,\n    ModDataMultiTex = 0x00010001,\n    ModDataMultiTexRev = 0x00010002,",
+      "packet_names": []
+    },
+    "0X0005": {
+      "opcode": "0X0005",
+      "documents": [
+        "ModData.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "ModDataTexAni = 0x00010000,\n    ModDataMultiTex = 0x00010001,\n    ModDataMultiTexRev = 0x00010002,",
+      "packet_names": []
+    },
+    "0X0006": {
+      "opcode": "0X0006",
+      "documents": [
+        "ModData.md",
+        "ModData.md",
+        "ModData.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "ModDataTexAni = 0x00010000,\n    ModDataMultiTex = 0x00010001,\n    ModDataMultiTexRev = 0x00010002,",
+      "packet_names": []
+    },
+    "0X0007": {
+      "opcode": "0X0007",
+      "documents": [
+        "ModData.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "ModDataTexAni = 0x00010000,\n    ModDataMultiTex = 0x00010001,\n    ModDataMultiTexRev = 0x00010002,",
+      "packet_names": []
+    },
+    "0X3000": {
+      "opcode": "0X3000",
+      "documents": [
+        "ObjectType.md",
+        "ObjectType.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n        /// NPCs, Monsters, COS\n        /// </summary>\n        NPC = 0x20001,",
+      "packet_names": []
+    },
+    "0X0400": {
+      "opcode": "0X0400",
+      "documents": [
+        "ObjectType.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "/// <summary>\n        /// NPCs, Monsters, COS\n        /// </summary>\n        NPC = 0x20001,",
+      "packet_names": []
+    },
+    "0X0025": {
+      "opcode": "0X0025",
+      "documents": [
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X000C": {
+      "opcode": "0X000C",
+      "documents": [
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X0009": {
+      "opcode": "0X0009",
+      "documents": [
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X7FFF": {
+      "opcode": "0X7FFF",
+      "documents": [
+        "Silkroad-Security.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X9ABF": {
+      "opcode": "0X9ABF",
+      "documents": [
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X8021": {
+      "opcode": "0X8021",
+      "documents": [
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X800C": {
+      "opcode": "0X800C",
+      "documents": [
+        "Silkroad-Security.md",
+        "Silkroad-Security.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Interesting articles from [florian0](https://github.com/florian0) you should read through.\n* [Handshake & Session Control](https://github.com/florian0/swiftness/wiki/Handshake%20&%20Session%20Control)\n* [Cyclic redundancy check](https://github.com/florian0/swiftness/wiki/Cyclic-redundancy-check)\n* [Encryption and Decryption using Blowfish](https://github.com/florian0/swiftness/wiki/Encryption-and-Decryption-using-Blowfish)",
+      "packet_names": []
+    },
+    "0X34A5": {
+      "opcode": "0X34A5",
+      "documents": [
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n0x34A5 | S → C | SERVER_AGENT_CHARACTER_INFO_BEGIN ([[Empty]])\n0x3013 | S → C | SERVER_AGENT_CHARACTER_INFO_DATA\n0x34A6 | S → C | SERVER_AGENT_CHARACTER_INFO_END ([[Empty]])",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3013": {
+      "opcode": "0X3013",
+      "documents": [
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n0x34A5 | S → C | SERVER_AGENT_CHARACTER_INFO_BEGIN ([[Empty]])\n0x3013 | S → C | SERVER_AGENT_CHARACTER_INFO_DATA\n0x34A6 | S → C | SERVER_AGENT_CHARACTER_INFO_END ([[Empty]])",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X34A6": {
+      "opcode": "0X34A6",
+      "documents": [
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n0x34A5 | S → C | SERVER_AGENT_CHARACTER_INFO_BEGIN ([[Empty]])\n0x3013 | S → C | SERVER_AGENT_CHARACTER_INFO_DATA\n0x34A6 | S → C | SERVER_AGENT_CHARACTER_INFO_END ([[Empty]])",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3017": {
+      "opcode": "0X3017",
+      "documents": [
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n0x34A5 | S → C | SERVER_AGENT_CHARACTER_INFO_BEGIN ([[Empty]])\n0x3013 | S → C | SERVER_AGENT_CHARACTER_INFO_DATA\n0x34A6 | S → C | SERVER_AGENT_CHARACTER_INFO_END ([[Empty]])",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3019": {
+      "opcode": "0X3019",
+      "documents": [
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n0x34A5 | S → C | SERVER_AGENT_CHARACTER_INFO_BEGIN ([[Empty]])\n0x3013 | S → C | SERVER_AGENT_CHARACTER_INFO_DATA\n0x34A6 | S → C | SERVER_AGENT_CHARACTER_INFO_END ([[Empty]])",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3018": {
+      "opcode": "0X3018",
+      "documents": [
+        "Split-packets.md"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "description": "Opcode | Direction | Name |\n------ | --------- | ---- |\n0x34A5 | S → C | SERVER_AGENT_CHARACTER_INFO_BEGIN ([[Empty]])\n0x3013 | S → C | SERVER_AGENT_CHARACTER_INFO_DATA\n0x34A6 | S → C | SERVER_AGENT_CHARACTER_INFO_END ([[Empty]])",
+      "packet_names": [
+        "Silkroad Security API]"
+      ]
+    },
+    "0X3C08": {
+      "opcode": "0X3C08",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C0C": {
+      "opcode": "0X3C0C",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C0E": {
+      "opcode": "0X3C0E",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C11": {
+      "opcode": "0X3C11",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C52": {
+      "opcode": "0X3C52",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C12": {
+      "opcode": "0X3C12",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C53": {
+      "opcode": "0X3C53",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C15": {
+      "opcode": "0X3C15",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C16": {
+      "opcode": "0X3C16",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C17": {
+      "opcode": "0X3C17",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C18": {
+      "opcode": "0X3C18",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C2C": {
+      "opcode": "0X3C2C",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C34": {
+      "opcode": "0X3C34",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C38": {
+      "opcode": "0X3C38",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C39": {
+      "opcode": "0X3C39",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C3B": {
+      "opcode": "0X3C3B",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C41": {
+      "opcode": "0X3C41",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C42": {
+      "opcode": "0X3C42",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    },
+    "0X3C43": {
+      "opcode": "0X3C43",
+      "documents": [
+        "StallErrorCode.md"
+      ],
+      "categories": [
+        "Economy"
+      ],
+      "description": "/// <summary>\n    /// Can set the value only from 1 to 1 billion gold.\n    /// </summary>\n    UIIT_MSG_FLEAMARKET_ERR_INVALID_PRICE = 0x3C08,",
+      "packet_names": []
+    }
+  },
+  "categories": {
+    "Global": [
+      "0X6005",
+      "0X9000",
+      "0XA003",
+      "0X2005",
+      "0X600D",
+      "0X6003",
+      "0X5000",
+      "0X2001",
+      "0X2002",
+      "0X6008",
+      "0XA008",
+      "0X2209"
+    ],
+    "Framework": [
+      "0X6005",
+      "0XA003",
+      "0X2005",
+      "0X600D",
+      "0XA309",
+      "0XA308",
+      "0X6003"
+    ],
+    "Other": [
+      "0X9000",
+      "0X600D",
+      "0X34B3",
+      "0X3101",
+      "0X34B4",
+      "0X3253",
+      "0X3254",
+      "0X3255",
+      "0X3047",
+      "0X3048",
+      "0X3049",
+      "0X8000",
+      "0X8006",
+      "0X8007",
+      "0X8008",
+      "0X8009",
+      "0X800A",
+      "0X800B",
+      "0XA101",
+      "0X5000",
+      "0X2001",
+      "0X2002",
+      "0X0200",
+      "0X1000",
+      "0X2000",
+      "0X4000",
+      "0XFFFF",
+      "0X0000",
+      "0X7DE4",
+      "0X44C4",
+      "0X4445",
+      "0X4282",
+      "0X3FCA",
+      "0X1950",
+      "0X0001",
+      "0X0003",
+      "0X0004",
+      "0X0005",
+      "0X0006",
+      "0X0007",
+      "0X3000",
+      "0X0400",
+      "0X0025",
+      "0X000C",
+      "0X0009",
+      "0X7FFF",
+      "0X9ABF",
+      "0X8021",
+      "0X800C",
+      "0X34A5",
+      "0X3013",
+      "0X34A6",
+      "0X3017",
+      "0X3019",
+      "0X3018"
+    ],
+    "Gateway": [
+      "0X600D",
+      "0X6100",
+      "0XA100",
+      "0X6104",
+      "0XA104",
+      "0X6101",
+      "0XA101",
+      "0X6106",
+      "0XA106",
+      "0X6102",
+      "0X2322",
+      "0X6323",
+      "0XA323",
+      "0XA102"
+    ],
+    "Agent": [
+      "0X7470",
+      "0XB470",
+      "0X7471",
+      "0XB471",
+      "0X7472",
+      "0XB472",
+      "0X7473",
+      "0XB473",
+      "0X7474",
+      "0XB474",
+      "0X7475",
+      "0XB475",
+      "0X7476",
+      "0XB476",
+      "0X7477",
+      "0XB477",
+      "0X7478",
+      "0XB478",
+      "0X747A",
+      "0XB47A",
+      "0X747B",
+      "0XB47B",
+      "0X747C",
+      "0XB47C",
+      "0X747D",
+      "0XB47D",
+      "0X747E",
+      "0XB47E",
+      "0X347F",
+      "0X7483",
+      "0XB483",
+      "0X3C80",
+      "0X3C81",
+      "0X3C82",
+      "0X3C86",
+      "0X3C87",
+      "0X7150",
+      "0XB150",
+      "0X7151",
+      "0XB151",
+      "0X7155",
+      "0XB155",
+      "0X3156",
+      "0X7157",
+      "0XB157",
+      "0X716A",
+      "0XB16A",
+      "0X6103",
+      "0XA103",
+      "0X34D2",
+      "0X74D3",
+      "0X6314",
+      "0XA314",
+      "0X6315",
+      "0X6316",
+      "0X70A7",
+      "0X304E",
+      "0X3056",
+      "0X7001",
+      "0XB001",
+      "0X7007",
+      "0XB007",
+      "0X7450",
+      "0XB450",
+      "0X7025",
+      "0XB025",
+      "0X3026",
+      "0X302D",
+      "0X7302",
+      "0XB302",
+      "0X3303",
+      "0X7304",
+      "0XB304",
+      "0X3305",
+      "0X7308",
+      "0XB308",
+      "0X7309",
+      "0XB309",
+      "0X730A",
+      "0XB30A",
+      "0X730B",
+      "0XB30B",
+      "0X730C",
+      "0XB30C",
+      "0X730D",
+      "0XB30D",
+      "0X7158",
+      "0X7506",
+      "0XB506",
+      "0X7507",
+      "0XB507",
+      "0X7508",
+      "0XB508",
+      "0X7509",
+      "0XB509",
+      "0X750A",
+      "0XB50A",
+      "0X750B",
+      "0XB50B",
+      "0X750C",
+      "0XB50C",
+      "0X350D",
+      "0X750E",
+      "0XB50E",
+      "0X3530",
+      "0X3531",
+      "0X3532",
+      "0X70C5",
+      "0XB0C5",
+      "0X70C6",
+      "0XB0C6",
+      "0X70C7",
+      "0XB0C7",
+      "0X30C8",
+      "0X30C9",
+      "0X30CA",
+      "0X70CB",
+      "0XB0CB",
+      "0X7116",
+      "0XB116",
+      "0X7117",
+      "0XB117",
+      "0X7420",
+      "0XB420",
+      "0X7021",
+      "0XB021",
+      "0XB070",
+      "0XB071",
+      "0XB0BD",
+      "0XB072",
+      "0X30BF",
+      "0X3020",
+      "0X3027",
+      "0X3809",
+      "0X7081",
+      "0XB081",
+      "0X7082",
+      "0XB082",
+      "0X7083",
+      "0XB083",
+      "0X7084",
+      "0XB084",
+      "0X3085",
+      "0X3086",
+      "0X3087",
+      "0X3088",
+      "0X3089",
+      "0X308C",
+      "0X7519",
+      "0XB519",
+      "0X751A",
+      "0XB51A",
+      "0X741A",
+      "0X751C",
+      "0XB51C",
+      "0X751D",
+      "0XB51D",
+      "0X351E",
+      "0X34B1",
+      "0X74B2",
+      "0X7516",
+      "0XB516",
+      "0X300C",
+      "0X3012",
+      "0X3014",
+      "0X3080",
+      "0X35B5",
+      "0X35B6",
+      "0X34BE",
+      "0X70EA",
+      "0XB0EA",
+      "0X30EF",
+      "0X70F0",
+      "0XB0F0",
+      "0X70F1",
+      "0XB0F1",
+      "0X70F2",
+      "0XB0F2",
+      "0X70F3",
+      "0XB0F3",
+      "0X70F4",
+      "0XB0F4",
+      "0X38F5",
+      "0X70F6",
+      "0XB0F6",
+      "0XB0F8",
+      "0X70F9",
+      "0XB0F9",
+      "0X70FA",
+      "0XB0FA",
+      "0X70FB",
+      "0XB0FB",
+      "0X70FC",
+      "0XB0FC",
+      "0X70FD",
+      "0XB0FD",
+      "0X70FF",
+      "0XB0FF",
+      "0X30FF",
+      "0X3100",
+      "0X34B3",
+      "0X3101",
+      "0X34B4",
+      "0X3102",
+      "0X3103",
+      "0X7103",
+      "0XB103",
+      "0X7104",
+      "0XB104",
+      "0X7105",
+      "0XB105",
+      "0X7106",
+      "0XB106",
+      "0X7107",
+      "0XB107",
+      "0X3908",
+      "0X3109",
+      "0X7110",
+      "0XB110",
+      "0X7112",
+      "0XB112",
+      "0X7113",
+      "0XB113",
+      "0X7114",
+      "0XB114",
+      "0X7250",
+      "0XB250",
+      "0X7251",
+      "0XB251",
+      "0X7252",
+      "0XB252",
+      "0X3253",
+      "0X3254",
+      "0X3255",
+      "0X7256",
+      "0XB256",
+      "0X3256",
+      "0X3257",
+      "0X7258",
+      "0X7259",
+      "0X725A",
+      "0X7501",
+      "0XB501",
+      "0X3038",
+      "0X3039",
+      "0X3040",
+      "0X3041",
+      "0X3042",
+      "0X3047",
+      "0X3048",
+      "0X3049",
+      "0X3052",
+      "0X3092",
+      "0X3201",
+      "0X7034",
+      "0XB034",
+      "0X703C",
+      "0XB03C",
+      "0X703E",
+      "0XB03E",
+      "0X703F",
+      "0XB03F",
+      "0X704C",
+      "0XB04C",
+      "0X30E0",
+      "0X70E1",
+      "0XB0E1",
+      "0X70E2",
+      "0XB0E2",
+      "0X70E3",
+      "0XB0E3",
+      "0X70E4",
+      "0XB0E4",
+      "0X70E5",
+      "0XB0E5",
+      "0X70E6",
+      "0XB0E6",
+      "0X30E6",
+      "0X30E7",
+      "0X30E8",
+      "0X74D4",
+      "0XB4D4",
+      "0X34D5",
+      "0X7005",
+      "0XB005",
+      "0X7006",
+      "0XB006",
+      "0X300A",
+      "0X34A9",
+      "0X34AA",
+      "0X3405",
+      "0X7010",
+      "0XB010",
+      "0X7060",
+      "0XB060",
+      "0X7061",
+      "0XB061",
+      "0X7062",
+      "0XB062",
+      "0X7063",
+      "0XB063",
+      "0X3864",
+      "0X3865",
+      "0X3065",
+      "0XB067",
+      "0X3068",
+      "0X7069",
+      "0XB069",
+      "0X706A",
+      "0XB06A",
+      "0X706B",
+      "0XB06B",
+      "0X706C",
+      "0XB06C",
+      "0X706D",
+      "0XB06D",
+      "0X306E",
+      "0X30CD",
+      "0X30CE",
+      "0X30D3",
+      "0X30D4",
+      "0X30D5",
+      "0X30D6",
+      "0X30D7",
+      "0X70D8",
+      "0XB0D8",
+      "0X70D9",
+      "0XB0D9",
+      "0X30DA",
+      "0X70DB",
+      "0XB0DB",
+      "0X30DC",
+      "0X30EC",
+      "0X3514",
+      "0X7515",
+      "0X3515",
+      "0X3CA2",
+      "0X705D",
+      "0XB05D",
+      "0X705E",
+      "0XB05E",
+      "0X385F",
+      "0X7118",
+      "0XB118",
+      "0X7119",
+      "0XB119",
+      "0X711A",
+      "0XB11A",
+      "0X3120",
+      "0X7121",
+      "0XB121",
+      "0X3153",
+      "0X3154",
+      "0X70A1",
+      "0XB0A1",
+      "0X70A2",
+      "0XB0A2",
+      "0X7202",
+      "0XB202",
+      "0X7203",
+      "0XB203",
+      "0X3204",
+      "0X70B1",
+      "0XB0B1",
+      "0X70B2",
+      "0XB0B2",
+      "0X70B3",
+      "0XB0B3",
+      "0X70B4",
+      "0XB0B4",
+      "0X70B5",
+      "0XB0B5",
+      "0X30B7",
+      "0X30B8",
+      "0X30B9",
+      "0X70BA",
+      "0XB0BA",
+      "0X30BB",
+      "0X74DF",
+      "0XB4DF",
+      "0X74E0",
+      "0XB4E0",
+      "0X34E1",
+      "0X7059",
+      "0XB059",
+      "0X705A",
+      "0XB05A",
+      "0X705B",
+      "0XB05B",
+      "0X74D2",
+      "0X8000",
+      "0X3C2B"
+    ],
+    "Economy": [
+      "0X7007",
+      "0X7021",
+      "0X7010",
+      "0X3C2B",
+      "0X7008",
+      "0X700A",
+      "0X700B",
+      "0X700D",
+      "0X700F",
+      "0X7017",
+      "0X7018",
+      "0X7019",
+      "0X701A",
+      "0X701B",
+      "0X701C",
+      "0X701D",
+      "0X701E",
+      "0X701F",
+      "0X7020",
+      "0X7022",
+      "0X3C08",
+      "0X3C0C",
+      "0X3C0E",
+      "0X3C11",
+      "0X3C52",
+      "0X3C12",
+      "0X3C53",
+      "0X3C15",
+      "0X3C16",
+      "0X3C17",
+      "0X3C18",
+      "0X3C2C",
+      "0X3C34",
+      "0X3C38",
+      "0X3C39",
+      "0X3C3B",
+      "0X3C41",
+      "0X3C42",
+      "0X3C43"
+    ],
+    "Party": [
+      "0X8000"
+    ],
+    "Communication": [
+      "0X2006",
+      "0X2008",
+      "0X200A",
+      "0X200B",
+      "0X200C",
+      "0X200D",
+      "0X200E"
+    ],
+    "Download": [
+      "0X6004",
+      "0X1001",
+      "0XA004"
+    ]
+  },
+  "errors": [
+    "UIIT_MSG_PARTYERR_UNKNOWN_ERROR",
+    "UIIT_MSG_WARENETWORK_ERROR_FAIL",
+    "UIIT_STT_GLOBAL_PASSWORD_INPUT_ERROR",
+    "UIIT_STT_OPEN_MARKET_BUYING_ERROR",
+    "UIIT_STT_OPEN_MARKET_CANCEL_ITEM_ERROR",
+    "UIIT_STT_OPEN_MARKET_COST_OVER_ERROR",
+    "UIIT_STT_OPEN_MARKET_ENTERD_PET_ERROR",
+    "UIIT_STT_OPEN_MARKET_ENTER_ERROR",
+    "UIIT_STT_OPEN_MARKET_ENTER_PAGE_ERROR",
+    "UIIT_STT_OPEN_MARKET_FIND_ERROR",
+    "UIIT_STT_OPEN_MARKET_MIN_TEXT_ERROR",
+    "UIIT_STT_OPEN_MARKET_RECEIPTED_ITEM_ERROR",
+    "UIIT_STT_OPEN_MARKET_TEXT_ERROR",
+    "UIO_MSG_ERROR_ACCOUNT_CONNECT_IMPOSSIBILE",
+    "UIO_MSG_ERROR_ACCOUNT_STOP",
+    "UIO_MSG_ERROR_CHARACTER_NAME_STRING",
+    "UIO_MSG_ERROR_CHARACTER_OVER_",
+    "UIO_MSG_ERROR_CHARACTER_SELECTWEAPON",
+    "UIO_MSG_ERROR_GRATIS_USER_BLOCKED",
+    "UIO_MSG_ERROR_ID",
+    "UIO_MSG_ERROR_OVERLAP",
+    "UIO_MSG_ERROR_SERVER_BUSY_CONNECT_IMPOSSIBILE",
+    "UIO_MSG_ERROR_SEVER_CONNECT",
+    "UIO_MSG_ERROR_THERE_IS_NO_ACCOUNT_INFO"
+  ],
+  "systems": [
+    "AGENT_ACADEMY_CREATE",
+    "AGENT_ACADEMY_DISBAND",
+    "AGENT_ACADEMY_GRADE",
+    "AGENT_ACADEMY_HONOR_RANK",
+    "AGENT_ACADEMY_INFO",
+    "AGENT_ACADEMY_KICK",
+    "AGENT_ACADEMY_LEAVE",
+    "AGENT_ACADEMY_MATCHING_CHANGE",
+    "AGENT_ACADEMY_MATCHING_DELETE",
+    "AGENT_ACADEMY_MATCHING_JOIN",
+    "AGENT_ACADEMY_MATCHING_LIST",
+    "AGENT_ACADEMY_MATCHING_LIST_REQUEST",
+    "AGENT_ACADEMY_MATCHING_LIST_RESPONSE",
+    "AGENT_ACADEMY_MATCHING_REGISTER",
+    "AGENT_ACADEMY_MATCHING_REQUEST",
+    "AGENT_ACADEMY_MATCHING_RESPONSE",
+    "AGENT_ACADEMY_UPDATE",
+    "AGENT_ACADEMY_UPDATE_BUFF",
+    "AGENT_ACADEMY_UPDATE_COMMENT",
+    "AGENT_ALCHEMY_CANCELED",
+    "AGENT_ALCHEMY_DISMANTLE",
+    "AGENT_ALCHEMY_DISMANTLE_REQUEST",
+    "AGENT_ALCHEMY_DISMANTLE_RESPONSE",
+    "AGENT_ALCHEMY_ENCHANT",
+    "AGENT_ALCHEMY_MANUFACTURE",
+    "AGENT_ALCHEMY_REINFORCE",
+    "AGENT_ALCHEMY_SOCKET",
+    "AGENT_AUTH",
+    "AGENT_AUTH_REQUEST",
+    "AGENT_AUTH_RESPONSE",
+    "AGENT_BARENA_OPERATION",
+    "AGENT_BARENA_REQUEST",
+    "AGENT_CAS_CLIENT",
+    "AGENT_CAS_CLIENT_REQUEST",
+    "AGENT_CAS_CLIENT_RESPONSE",
+    "AGENT_CAS_SERVER_REQUEST",
+    "AGENT_CAS_SERVER_RESPONSE",
+    "AGENT_CHARACTER_BODYSTATE_REQUEST",
+    "AGENT_CHARACTER_EXP_UPDATE",
+    "AGENT_CHARACTER_INFO_BEGIN",
+    "AGENT_CHARACTER_INFO_DATA",
+    "AGENT_CHARACTER_INFO_END",
+    "AGENT_CHARACTER_INFO_UPDATE",
+    "AGENT_CHARACTER_SELECTION_ACTION",
+    "AGENT_CHARACTER_SELECTION_ACTION_REQUEST",
+    "AGENT_CHARACTER_SELECTION_ACTION_RESPONSE",
+    "AGENT_CHARACTER_SELECTION_JOIN",
+    "AGENT_CHARACTER_SELECTION_JOIN_REQUEST",
+    "AGENT_CHARACTER_SELECTION_JOIN_RESPONSE",
+    "AGENT_CHARACTER_SELECTION_RENAME",
+    "AGENT_CHARACTER_SELECTION_RENAME_REQUEST",
+    "AGENT_CHARACTER_SELECTION_RENAME_RESPONSE",
+    "AGENT_CHAT",
+    "AGENT_CHAT_REQUEST",
+    "AGENT_CHAT_RESPONSE",
+    "AGENT_CHAT_RESTRICT",
+    "AGENT_CHAT_UPDATE",
+    "AGENT_COMMUNITY_BLOCK",
+    "AGENT_COMMUNITY_FRIEND_ADD",
+    "AGENT_COMMUNITY_FRIEND_DELETE",
+    "AGENT_COMMUNITY_FRIEND_INFO",
+    "AGENT_COMMUNITY_FRIEND_REQUEST",
+    "AGENT_COMMUNITY_FRIEND_RESPONSE",
+    "AGENT_COMMUNITY_MEMO_DELETE",
+    "AGENT_COMMUNITY_MEMO_LIST",
+    "AGENT_COMMUNITY_MEMO_OPEN",
+    "AGENT_COMMUNITY_MEMO_SEND",
+    "AGENT_COMMUNITY_MEMO_SEND_GROUP",
+    "AGENT_CONFIG_UPDATE",
+    "AGENT_CONSIGNMENT_BUFF_ADD",
+    "AGENT_CONSIGNMENT_BUFF_REMOVE",
+    "AGENT_CONSIGNMENT_BUFF_UPDATE",
+    "AGENT_CONSIGNMENT_BUY",
+    "AGENT_CONSIGNMENT_BUY_REQUEST",
+    "AGENT_CONSIGNMENT_BUY_RESPONSE",
+    "AGENT_CONSIGNMENT_CLOSE",
+    "AGENT_CONSIGNMENT_CLOSE_REQUEST",
+    "AGENT_CONSIGNMENT_CLOSE_RESPONSE",
+    "AGENT_CONSIGNMENT_DETAIL",
+    "AGENT_CONSIGNMENT_DETAIL_REQUEST",
+    "AGENT_CONSIGNMENT_DETAIL_RESPONSE",
+    "AGENT_CONSIGNMENT_LIST",
+    "AGENT_CONSIGNMENT_LIST_REQUEST",
+    "AGENT_CONSIGNMENT_LIST_RESPONSE",
+    "AGENT_CONSIGNMENT_REGISTER",
+    "AGENT_CONSIGNMENT_REGISTER_REQUEST",
+    "AGENT_CONSIGNMENT_REGISTER_RESPONSE",
+    "AGENT_CONSIGNMENT_SEARCH",
+    "AGENT_CONSIGNMENT_SEARCH_REQUEST",
+    "AGENT_CONSIGNMENT_SEARCH_RESPONSE",
+    "AGENT_CONSIGNMENT_SETTLE",
+    "AGENT_CONSIGNMENT_SETTLE_REQUEST",
+    "AGENT_CONSIGNMENT_SETTLE_RESPONSE",
+    "AGENT_CONSIGNMENT_UNREGISTER",
+    "AGENT_CONSIGNMENT_UNREGISTER_REQUEST",
+    "AGENT_CONSIGNMENT_UNREGISTER_RESPONSE",
+    "AGENT_CONSIGNMENT_UPDATE",
+    "AGENT_COS_COMMAND",
+    "AGENT_COS_INFO",
+    "AGENT_COS_NAME",
+    "AGENT_COS_TERMINATE",
+    "AGENT_COS_UNSUMMON",
+    "AGENT_COS_UPDATE",
+    "AGENT_COS_UPDATE_RIDESTATE",
+    "AGENT_COS_UPDATE_SETTINGS",
+    "AGENT_COS_UPDATE_STATE",
+    "AGENT_ENTITY_GROUPSPAWN_BEGIN",
+    "AGENT_ENTITY_GROUPSPAWN_DATA",
+    "AGENT_ENTITY_GROUPSPAWN_END",
+    "AGENT_ENTITY_MOVEMENT",
+    "AGENT_ENTITY_MOVEMENT_REQUEST",
+    "AGENT_ENTITY_MOVEMENT_RESPONSE",
+    "AGENT_ENTITY_SKILL_BUFF_ADD",
+    "AGENT_ENTITY_SKILL_BUFF_REMOVE",
+    "AGENT_ENTITY_SKILL_CAST_BEGIN",
+    "AGENT_ENTITY_SKILL_CAST_END",
+    "AGENT_ENTITY_STALL_ACTION",
+    "AGENT_ENTITY_STALL_CREATE",
+    "AGENT_ENTITY_STALL_DESTROY",
+    "AGENT_ENTITY_STALL_NAME",
+    "AGENT_ENTITY_STATE_UPDATE",
+    "AGENT_ENTITY_UPDATE_STALL_NAME",
+    "AGENT_ENVIROMMENT_CELESTIAL_POSITION",
+    "AGENT_ENVIRONMENT_CELESTIAL_POSITION",
+    "AGENT_ENVIRONMENT_CELESTIAL_UPDATE",
+    "AGENT_ENVIRONMENT_WEATHER_UPDATE",
+    "AGENT_EXCHANGE_APPROVE",
+    "AGENT_EXCHANGE_APPROVED",
+    "AGENT_EXCHANGE_APPROVE_REQUEST",
+    "AGENT_EXCHANGE_APPROVE_RESPONSE",
+    "AGENT_EXCHANGE_CANCEL",
+    "AGENT_EXCHANGE_CANCELED",
+    "AGENT_EXCHANGE_CANCEL_REQUEST",
+    "AGENT_EXCHANGE_CANCEL_RESPONSE",
+    "AGENT_EXCHANGE_CONFIRM",
+    "AGENT_EXCHANGE_CONFIRMED",
+    "AGENT_EXCHANGE_CONFIRM_REQUEST",
+    "AGENT_EXCHANGE_CONFIRM_RESPONSE",
+    "AGENT_EXCHANGE_START",
+    "AGENT_EXCHANGE_STARTED",
+    "AGENT_EXCHANGE_START_REQUEST",
+    "AGENT_EXCHANGE_START_RESPONSE",
+    "AGENT_EXCHANGE_UPDATE",
+    "AGENT_EXCHANGE_UPDATE_ITEMS",
+    "AGENT_FGW_EXIT",
+    "AGENT_FGW_RECALL_LIST",
+    "AGENT_FGW_RECALL_MEMBER",
+    "AGENT_FGW_RECALL_REQUEST",
+    "AGENT_FGW_RECALL_RESPONSE",
+    "AGENT_FGW_UPDATE",
+    "AGENT_FLAGWAR_REGISTER",
+    "AGENT_FLAGWAR_UPDATE",
+    "AGENT_FRPVP_UPDATE",
+    "AGENT_FRPVP_UPDATE_REQUEST",
+    "AGENT_FRPVP_UPDATE_RESPONSE",
+    "AGENT_GAME_INVITE",
+    "AGENT_GAME_NOTIFY",
+    "AGENT_GAME_READY",
+    "AGENT_GAME_RESET",
+    "AGENT_GAME_RESET_COMPLETE",
+    "AGENT_GAME_SERVERTIME",
+    "AGENT_GUIDE",
+    "AGENT_GUIDE_REQUEST",
+    "AGENT_GUIDE_RESPONSE",
+    "AGENT_GUILD_CREATE",
+    "AGENT_GUILD_DISBAND",
+    "AGENT_GUILD_DONATE",
+    "AGENT_GUILD_DONATE_OBSOLETE",
+    "AGENT_GUILD_ELECTION_PARTICIPATE",
+    "AGENT_GUILD_ELECTION_START",
+    "AGENT_GUILD_ELECTION_UPDATE",
+    "AGENT_GUILD_ELECTION_VOTE",
+    "AGENT_GUILD_ENTITY_REMOVE",
+    "AGENT_GUILD_ENTITY_UPDATE",
+    "AGENT_GUILD_ENTITY_UPDATE_CREST",
+    "AGENT_GUILD_ENTITY_UPDATE_HOSTILITY",
+    "AGENT_GUILD_ENTITY_UPDATE_NICKNAME",
+    "AGENT_GUILD_ENTITY_UPDATE_SIEGEAUTH",
+    "AGENT_GUILD_GP_HISTORY",
+    "AGENT_GUILD_INFO_BEGIN",
+    "AGENT_GUILD_INFO_DATA",
+    "AGENT_GUILD_INFO_END",
+    "AGENT_GUILD_INVITE",
+    "AGENT_GUILD_KICK",
+    "AGENT_GUILD_LEAVE",
+    "AGENT_GUILD_MERCENARY_ATTR",
+    "AGENT_GUILD_MERCENARY_TERMINATE",
+    "AGENT_GUILD_PROMOTE",
+    "AGENT_GUILD_STORAGE_BEGIN",
+    "AGENT_GUILD_STORAGE_CLOSE",
+    "AGENT_GUILD_STORAGE_DATA",
+    "AGENT_GUILD_STORAGE_END",
+    "AGENT_GUILD_STORAGE_LIST",
+    "AGENT_GUILD_STORAGE_OPEN",
+    "AGENT_GUILD_TRANSFER",
+    "AGENT_GUILD_UNION_INFO",
+    "AGENT_GUILD_UNION_INVITE",
+    "AGENT_GUILD_UNION_KICK",
+    "AGENT_GUILD_UNION_LEAVE",
+    "AGENT_GUILD_UPDATE",
+    "AGENT_GUILD_UPDATE_NICKNAME",
+    "AGENT_GUILD_UPDATE_NOTICE",
+    "AGENT_GUILD_UPDATE_PERMISSION",
+    "AGENT_GUILD_UPDATE_SIEGEAUTH",
+    "AGENT_GUILD_WAR_END",
+    "AGENT_GUILD_WAR_INFO",
+    "AGENT_GUILD_WAR_REQUEST",
+    "AGENT_GUILD_WAR_REWARD",
+    "AGENT_GUILD_WAR_START",
+    "AGENT_INVENTORY_ENTITY_EQUIP",
+    "AGENT_INVENTORY_ENTITY_EQUIP_TIMER_START",
+    "AGENT_INVENTORY_ENTITY_EQUIP_TIMER_STOP",
+    "AGENT_INVENTORY_ENTITY_UNEQUIP",
+    "AGENT_INVENTORY_ITEM_REPAIR",
+    "AGENT_INVENTORY_ITEM_USE",
+    "AGENT_INVENTORY_OPERATION",
+    "AGENT_INVENTORY_STORAGE_BEGIN",
+    "AGENT_INVENTORY_STORAGE_DATA",
+    "AGENT_INVENTORY_STORAGE_END",
+    "AGENT_INVENTORY_STORAGE_INFO_BEGIN",
+    "AGENT_INVENTORY_STORAGE_INFO_DATA",
+    "AGENT_INVENTORY_STORAGE_INFO_END",
+    "AGENT_INVENTORY_STORAGE_OPEN",
+    "AGENT_INVENTORY_UPDATE_AMMO",
+    "AGENT_INVENTORY_UPDATE_ITEM_DURABILITY",
+    "AGENT_INVENTORY_UPDATE_ITEM_STATS",
+    "AGENT_INVENTORY_UPDATE_SIZE",
+    "AGENT_JOB_ALIAS",
+    "AGENT_JOB_COS_DISTANCE",
+    "AGENT_JOB_EXPORT_DETAIL",
+    "AGENT_JOB_JOIN",
+    "AGENT_JOB_JOIN_ACK",
+    "AGENT_JOB_JOIN_REQ",
+    "AGENT_JOB_LEAVE",
+    "AGENT_JOB_LEAVE_ACK",
+    "AGENT_JOB_LEAVE_REQ",
+    "AGENT_JOB_OUTCOME",
+    "AGENT_JOB_PREV_INFO",
+    "AGENT_JOB_RANKING",
+    "AGENT_JOB_UPDATE_EXP",
+    "AGENT_JOB_UPDATE_PRICE",
+    "AGENT_JOB_UPDATE_SAFETRADE",
+    "AGENT_JOB_UPDATE_SCALE",
+    "AGENT_LOGOUT",
+    "AGENT_LOGOUT_CANCEL",
+    "AGENT_LOGOUT_CANCEL_REQUEST",
+    "AGENT_LOGOUT_CANCEL_RESPONSE",
+    "AGENT_LOGOUT_REQUEST",
+    "AGENT_LOGOUT_RESPONSE",
+    "AGENT_LOGOUT_SUCCESS",
+    "AGENT_LOGUT_SUCCESS",
+    "AGENT_MAGICOPTION_GRANT",
+    "AGENT_OPERATOR_COMMAND",
+    "AGENT_OPERATOR_COMMAND_REQUEST",
+    "AGENT_OPERATOR_COMMAND_RESPONSE",
+    "AGENT_OPERATOR_PUNISHMENT",
+    "AGENT_PARTY_CREATE",
+    "AGENT_PARTY_CREATED",
+    "AGENT_PARTY_CREATED_FROM_MATCHING",
+    "AGENT_PARTY_CREATE_ACK",
+    "AGENT_PARTY_CREATE_FROM_MATCHING",
+    "AGENT_PARTY_CREATE_REQ",
+    "AGENT_PARTY_DISTRIBUTION",
+    "AGENT_PARTY_INVITE",
+    "AGENT_PARTY_INVITE_ACK",
+    "AGENT_PARTY_INVITE_REQ",
+    "AGENT_PARTY_KICK",
+    "AGENT_PARTY_KICK_REQ",
+    "AGENT_PARTY_LEAVE",
+    "AGENT_PARTY_MATCHING_CHANGE",
+    "AGENT_PARTY_MATCHING_CHANGE_REQUEST",
+    "AGENT_PARTY_MATCHING_CHANGE_RESPONSE",
+    "AGENT_PARTY_MATCHING_DELETE",
+    "AGENT_PARTY_MATCHING_DELETE_ACK",
+    "AGENT_PARTY_MATCHING_DELETE_REQ",
+    "AGENT_PARTY_MATCHING_FORM",
+    "AGENT_PARTY_MATCHING_FORM_REQUEST",
+    "AGENT_PARTY_MATCHING_FORM_RESPONSE",
+    "AGENT_PARTY_MATCHING_JOIN",
+    "AGENT_PARTY_MATCHING_JOIN_ACK",
+    "AGENT_PARTY_MATCHING_JOIN_REQ",
+    "AGENT_PARTY_MATCHING_LIST",
+    "AGENT_PARTY_MATCHING_LIST_REQUEST",
+    "AGENT_PARTY_MATCHING_LIST_RESPONSE",
+    "AGENT_PARTY_MATCHING_PLAYER_JOIN",
+    "AGENT_PARTY_MATCHING_PLAYER_JOIN_ACK",
+    "AGENT_PARTY_MATCHING_PLAYER_JOIN_REQ",
+    "AGENT_PARTY_UPDATE",
+    "AGENT_PK_UPDATE_DAILY",
+    "AGENT_PK_UPDATE_LEVEL",
+    "AGENT_PK_UPDATE_PENALTY",
+    "AGENT_QUEST_ABANDON",
+    "AGENT_QUEST_CAPTURE_RESULT",
+    "AGENT_QUEST_DINGDONG",
+    "AGENT_QUEST_GATHER",
+    "AGENT_QUEST_GATHER_CANCEL",
+    "AGENT_QUEST_MARK_ADD",
+    "AGENT_QUEST_MARK_REMOVE",
+    "AGENT_QUEST_NOTIFY",
+    "AGENT_QUEST_REWAD_SELECT",
+    "AGENT_QUEST_REWARD_TALK",
+    "AGENT_QUEST_SCRIPT",
+    "AGENT_QUEST_TALK",
+    "AGENT_QUEST_UPDATE",
+    "AGENT_SIEGE_ACTION",
+    "AGENT_SIEGE_RETURN",
+    "AGENT_SIEGE_UPDATE",
+    "AGENT_SILK_GACHA_ANNOUNCE",
+    "AGENT_SILK_GACHA_EXCHANGE",
+    "AGENT_SILK_GACHA_PLAY",
+    "AGENT_SILK_HISTORY",
+    "AGENT_SILK_NOTIFY",
+    "AGENT_SILK_UPDATE",
+    "AGENT_SKILL_LEARN",
+    "AGENT_SKILL_MASTERY_LEARN",
+    "AGENT_SKILL_MASTERY_LEARN_REQUEST",
+    "AGENT_SKILL_MASTERY_LEARN_RESPONSE",
+    "AGENT_SKILL_MASTERY_WITHDRAW",
+    "AGENT_SKILL_WITHDRAW",
+    "AGENT_SKILL_WITHDRAW_INFO_WND",
+    "AGENT_STALL_BUY",
+    "AGENT_STALL_BUY_REQUEST",
+    "AGENT_STALL_BUY_RESPONSE",
+    "AGENT_STALL_CREATE",
+    "AGENT_STALL_CREATE_REQUEST",
+    "AGENT_STALL_CREATE_RESPONSE",
+    "AGENT_STALL_DESTROY",
+    "AGENT_STALL_DESTROY_REQUEST",
+    "AGENT_STALL_DESTROY_RESPONSE",
+    "AGENT_STALL_ENTITY_ACTION",
+    "AGENT_STALL_ENTITY_CREATE",
+    "AGENT_STALL_ENTITY_DESTROY",
+    "AGENT_STALL_ENTITY_NAME",
+    "AGENT_STALL_LEAVE",
+    "AGENT_STALL_LEAVE_REQUEST",
+    "AGENT_STALL_LEAVE_RESPONSE",
+    "AGENT_STALL_TALK",
+    "AGENT_STALL_TALK_REQUEST",
+    "AGENT_STALL_TALK_RESPONSE",
+    "AGENT_STALL_UPDATE",
+    "AGENT_STALL_UPDATE_REQUEST",
+    "AGENT_STALL_UPDATE_RESPONSE",
+    "AGENT_TAP_ICON",
+    "AGENT_TAP_INFO",
+    "AGENT_TAP_INFO_REQUEST",
+    "AGENT_TAP_INFO_RESPONSE",
+    "AGENT_TAP_UPDATE",
+    "AGENT_TAP_UPDATE_REQUEST",
+    "AGENT_TAP_UPDATE_RESPONSE",
+    "AGENT_TELEPORT_CANCEL",
+    "AGENT_TELEPORT_DESIGNATE",
+    "AGENT_TELEPORT_USE",
+    "AGENT_TELEPORT_USE_REQUEST",
+    "DOWNLOAD_FILE",
+    "DOWNLOAD_FILE_CHUNK",
+    "DOWNLOAD_FILE_COMPLETE",
+    "DOWNLOAD_FILE_REQUEST",
+    "DOWNLOAD_FILE_RESPONSE",
+    "FRAMEWORK_MSG_CERTIFICATION_ACK",
+    "FRAMEWORK_MSG_CERTIFICATION_REQ",
+    "FRAMEWORK_PATCH_PREPARE_ACK",
+    "GATEWAY_LOGIN",
+    "GATEWAY_LOGIN_IBUV_CHALLENGE",
+    "GATEWAY_LOGIN_IBUV_CONFIRM_REQUEST",
+    "GATEWAY_LOGIN_IBUV_CONFIRM_RESPONSE",
+    "GATEWAY_LOGIN_REQUEST",
+    "GATEWAY_LOGIN_RESPONSE",
+    "GATEWAY_NOTICE",
+    "GATEWAY_NOTICE_REQUEST",
+    "GATEWAY_NOTICE_RESPONSE",
+    "GATEWAY_NOT_IN_SERVICE",
+    "GATEWAY_PATCH",
+    "GATEWAY_PATCH_REQUEST",
+    "GATEWAY_PATCH_RESPONSE",
+    "GATEWAY_SHARD_LIST",
+    "GATEWAY_SHARD_LIST_PING_REQUEST",
+    "GATEWAY_SHARD_LIST_PING_RESPONSE",
+    "GATEWAY_SHARD_LIST_REQUEST",
+    "GATEWAY_SHARD_LIST_RESPONSE"
+  ],
+  "total_packets": 503,
+  "total_documents": 127
+}

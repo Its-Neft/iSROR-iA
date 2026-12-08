@@ -29,6 +29,19 @@ Start there unless the task already clearly belongs to a narrower domain.
 - `skills/silkroad-script-ui-reference`
 - `skills/silkroad-security-reference`
 
+## Supplementary references
+
+Recovered on 2026-12-07 from local installs that were never pushed. They overlap partly with the reference skills above; prefer the `*-reference` skill when both apply.
+
+- `skills/silkroad-protocol-reference` (packet and opcode tables)
+- `skills/silkroad-packet-protocol`
+- `skills/silkroad-security`
+- `skills/silkroad-enum-reference`
+- `skills/silkroad-game-formats`
+- `skills/silkroad-game-structures`
+- `skills/silkroad-dev-tools`
+- `skills/pk2-parser-expert`
+
 ## Archive
 
 - `skills/isror-ai-system`
